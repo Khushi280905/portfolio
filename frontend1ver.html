@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Khushi's Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header>
+    <h1>Khushi's Portfolio</h1>
+    <nav aria-label="Primary navigation">
+      <button type="button" onclick="scrollToSection('hero')">Home</button>
+      <button type="button" onclick="scrollToSection('projects')">Projects</button>
+      <button type="button" onclick="scrollToSection('contact')">Contact</button>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="hero" tabindex="-1">
+      <h2>Welcome to My Creative Space</h2>
+      <p>I'm a developer passionate about crafting beautiful and functional digital experiences.</p>
+    </section>
+
+    <section class="projects" id="projects" tabindex="-1">
+      <h2>Featured Projects</h2>
+      <div class="project-list">
+        <article class="project-card">
+          <h3>Project One</h3>
+          <p>A modern responsive website built with HTML, CSS, and JavaScript.</p>
+        </article>
+        <article class="project-card">
+          <h3>Project Two</h3>
+          <p>An interactive web app demonstrating API integration and animations.</p>
+        </article>
+        <article class="project-card">
+          <h3>Project Three</h3>
+          <p>A portfolio site with smooth transitions, sliders, and engaging content.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact" id="contact" tabindex="-1">
+      <h2>Let's Work Together</h2>
+      <p>Reach out for collaborations or just a friendly hello ✨</p>
+      <button type="button" onclick="alert('Contact form coming soon!')">Contact Me</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Khushi Gupta. All rights reserved.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

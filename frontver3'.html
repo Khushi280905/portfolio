@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khushi's Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: linear-gradient(to bottom right, #e0f7fa, #ffffff);
+      color: #333;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav button {
+      background: none;
+      border: none;
+      margin-left: 20px;
+      font-size: 16px;
+      cursor: pointer;
+      color: #555;
+      transition: color 0.3s;
+    }
+    nav button:hover {
+      color: #0077b6;
+    }
+    section {
+      padding: 60px 20px;
+    }
+    .hero {
+      text-align: center;
+      animation: fadeIn 1s ease-in-out;
+    }
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 800;
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 20px;
+      color: #666;
+    }
+    .projects, .experience, .pathway, .research, .resume, .portfolio-section {
+      background: #e0f2f1;
+    }
+    h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 40px;
+    }
+    .card-list {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .card {
+      background: #fff;
+      border-radius: 10px;
+      padding: 20px;
+      width: 300px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s ease;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+    }
+    .contact {
+      text-align: center;
+    }
+    .contact button {
+      padding: 15px 30px;
+      background-color: #0077b6;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .contact button:hover {
+      background-color: #023e8a;
+    }
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 20px 0;
+    }
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Khushi's Portfolio</h1>
+    <nav>
+      <button onclick="scrollToSection('hero')">Home</button>
+      <button onclick="scrollToSection('projects')">Projects</button>
+      <button onclick="scrollToSection('experience')">Experience</button>
+      <button onclick="scrollToSection('pathway')">Pathway</button>
+      <button onclick="scrollToSection('research')">Research Papers</button>
+      <button onclick="scrollToSection('resume')">Resume</button>
+      <button onclick="scrollToSection('portfolio')">Portfolio</button>
+      <button onclick="scrollToSection('contact')">Contact</button>
+    </nav>
+  </header>
+
+  <section class="hero" id="hero">
+    <h1>Welcome to My Creative Space</h1>
+    <p>I'm a developer passionate about crafting beautiful and functional digital experiences.</p>
+  </section>
+
+  <section class="projects" id="projects">
+    <h2>Featured Projects</h2>
+    <div class="card-list">
+      <div class="card">
+        <h3>Project One</h3>
+        <p>A modern responsive website built with HTML, CSS, and JavaScript.</p>
+      </div>
+      <div class="card">
+        <h3>Project Two</h3>
+        <p>An interactive web app demonstrating API integration and animations.</p>
+      </div>
+      <div class="card">
+        <h3>Project Three</h3>
+        <p>A portfolio site with smooth transitions, sliders, and engaging content.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="experience" id="experience">
+    <h2>Experience</h2>
+    <div class="card-list">
+      <div class="card">
+        <h3>Frontend Developer Intern</h3>
+        <p>Worked on responsive design and implemented UI components using React.</p>
+      </div>
+      <div class="card">
+        <h3>Freelance Web Designer</h3>
+        <p>Delivered modern websites for small businesses and personal brands.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="pathway" id="pathway">
+    <h2>Learning Pathway</h2>
+    <div class="card-list">
+      <div class="card">
+        <h3>Frontend Development</h3>
+        <p>HTML, CSS, JavaScript, React, Tailwind CSS</p>
+      </div>
+      <div class="card">
+        <h3>Backend Basics</h3>
+        <p>Node.js, Express.js, MongoDB</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="research" id="research">
+    <h2>Research Papers</h2>
+    <div class="card-list">
+      <div class="card">
+        <h3>AI in Web Development</h3>
+        <p>Exploring the integration of AI technologies in modern frontend development.</p>
+      </div>
+      <div class="card">
+        <h3>Responsive Design Principles</h3>
+        <p>In-depth research on making web apps user-friendly across all devices.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="resume" id="resume">
+    <h2>Resume</h2>
+    <div style="text-align: center">
+      <p>Click below to download my resume:</p>
+      <a href="#" download class="contact button">Download Resume (PDF)</a>
+    </div>
+  </section>
+
+  <section class="portfolio-section" id="portfolio">
+    <h2>Full Portfolio</h2>
+    <div class="card-list">
+      <div class="card">
+        <h3>Design Portfolio</h3>
+        <p>Branding, logos, and UI mockups created using Figma and Adobe XD.</p>
+      </div>
+      <div class="card">
+        <h3>Code Portfolio</h3>
+        <p>Links to GitHub repositories and live demos of web applications.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="contact" id="contact">
+    <h2>Let's Work Together</h2>
+    <p>Reach out for collaborations or just a friendly hello ✨</p>
+    <button onclick="alert('Contact form coming soon!')">Contact Me</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Khushi Gupta. All rights reserved.</p>
+  </footer>
+
+  <script>
+    function scrollToSection(id) {
+      document.getElementById(id).scrollIntoView({ behavior: 'smooth' });
+    }
+  </script>
+</body>
+</html>

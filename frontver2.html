@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Khushi's Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600;800&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+    body {
+      background: linear-gradient(to bottom right, #e0f7fa, #ffffff);
+      color: #333;
+      scroll-behavior: smooth;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 20px 40px;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    nav a {
+      margin-left: 20px;
+      font-size: 16px;
+      color: #555;
+      text-decoration: none;
+      transition: color 0.3s;
+    }
+    nav a:hover {
+      color: #0077b6;
+    }
+    section {
+      padding: 80px 20px;
+      text-align: center;
+    }
+    .hero h1 {
+      font-size: 48px;
+      font-weight: 800;
+      margin-bottom: 20px;
+      animation: fadeInDown 1s ease-in-out;
+    }
+    .hero p {
+      font-size: 20px;
+      color: #666;
+      animation: fadeInUp 1s ease-in-out;
+    }
+    .projects, .experience {
+      background: #f1faff;
+    }
+    .projects h2, .experience h2 {
+      font-size: 36px;
+      margin-bottom: 40px;
+    }
+    .card-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      justify-content: center;
+    }
+    .card {
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+      transition: transform 0.3s;
+      width: 280px;
+    }
+    .card:hover {
+      transform: translateY(-10px);
+    }
+    .contact button {
+      padding: 15px 30px;
+      background-color: #0077b6;
+      color: white;
+      font-size: 16px;
+      border: none;
+      border-radius: 30px;
+      cursor: pointer;
+      transition: background 0.3s;
+    }
+    .contact button:hover {
+      background-color: #023e8a;
+    }
+    footer {
+      background: #333;
+      color: #fff;
+      text-align: center;
+      padding: 20px 0;
+    }
+    @keyframes fadeInDown {
+      from { opacity: 0; transform: translateY(-20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(20px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Khushi's Portfolio</h1>
+    <nav>
+      <a href="#hero">Home</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="hero" class="hero">
+    <h1>Welcome to My Creative Space</h1>
+    <p>Developer | Designer | Dreamer of beautiful digital things ✨</p>
+  </section>
+
+  <section id="projects" class="projects">
+    <h2>Projects</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>Portfolio Website</h3>
+        <p>Modern responsive site built with HTML/CSS/JS. Hosted on GitHub Pages.</p>
+      </div>
+      <div class="card">
+        <h3>API Weather App</h3>
+        <p>Live weather updates using OpenWeatherMap API with sleek animations.</p>
+      </div>
+      <div class="card">
+        <h3>Task Manager</h3>
+        <p>A full CRUD app built with Vanilla JS for managing daily tasks efficiently.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="experience" class="experience">
+    <h2>Experience</h2>
+    <div class="card-grid">
+      <div class="card">
+        <h3>Frontend Developer Intern</h3>
+        <p>Designed and developed reusable UI components using React and Tailwind.</p>
+      </div>
+      <div class="card">
+        <h3>Freelance Web Designer</h3>
+        <p>Worked with clients to create custom web experiences for small businesses.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="contact">
+    <h2>Let's Work Together</h2>
+    <p>Reach out for collaborations, projects or just a friendly hello 👋</p>
+    <button onclick="window.location='mailto:your.email@example.com'">Contact Me</button>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Khushi Gupta. All rights reserved.</p>
+  </footer>
+</body>
+</html>
